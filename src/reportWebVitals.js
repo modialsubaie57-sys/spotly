@@ -1,13 +1,6 @@
-const reportWebVitals = onPerfEntry => {
-  if (onPerfEntry && onPerfEntry instanceof Function) {
-    import('web-vitals').then(({ getCLS, getFID, getFCP, getLCP, getTTFB }) => {
-      getCLS(onPerfEntry);
-      getFID(onPerfEntry);
-      getFCP(onPerfEntry);
-      getLCP(onPerfEntry);
-      getTTFB(onPerfEntry);
-    });
-  }
+// تم تعطيل تتبع الأداء مؤقتًا لأن مكتبة web-vitals غير مثبتة
+const reportWebVitals = () => {
+  // يمكنك إعادة تفعيل التتبع لاحقًا إذا ثبتّي المكتبة
 };
 
 export default reportWebVitals;
